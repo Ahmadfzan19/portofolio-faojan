@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmad Faojan, jasa bikin website untuk UMKM</title>
+<meta name="description" content="Jasa pembuatan website untuk UMKM oleh Ahmad Faojan. Landing page, company profile, toko online. Bukti kerja DuitKita, aplikasi keuangan keluarga yang live.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600;700&family=Wix+Madefor+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · v2.0.0 · redesign: full · theme: Dusk (same as resume, banking keywords) · genre: modern-minimal · shape: price ledger, words material · hero: slate, offer set large, bone well below · signature: packages as a ruled ledger with tabular prices · dusk: fog/ridge/periwinkle-apricot/glass */
+/* Hallmark · slop tells removed: plan cards, chip cloud, emoji headings, badge pill, middle-dot meta, system display face */
+:root{
+  --color-paper:oklch(17.5% 0.014 268);
+  --color-paper-2:oklch(21% 0.016 268);
+  --color-ink:oklch(96% 0.006 75);
+  --color-ink-2:oklch(85% 0.010 262);
+  --color-muted:oklch(70% 0.016 262);
+  --color-rule:oklch(30% 0.018 268);
+  --color-accent:oklch(77% 0.10 274);
+  --color-accent-ink:oklch(19% 0.035 274);
+  --color-accent-hi:oklch(84% 0.085 274);
+  --color-accent-deep:oklch(44% 0.13 274);
+  --color-apricot:oklch(83% 0.095 62);
+  --color-well:oklch(94% 0.012 70);
+  --color-well-ink:oklch(21% 0.022 268);
+  --color-well-muted:oklch(47% 0.022 265);
+  --color-well-rule:oklch(87.5% 0.009 75);
+  --color-focus:oklch(80% 0.10 274);
+  --color-light:oklch(100% 0 0);
+  --font-display:"Wix Madefor Display",ui-sans-serif,system-ui,sans-serif;
+  --font-body:"Wix Madefor Text",ui-sans-serif,system-ui,sans-serif;
+  --radius-card:18px;
+  --radius-pill:999px;
+  --rule-hair:1px;
+  --tracking-display:-0.022em;
+  --display-weight:500;
+  --space-xs:0.5rem;
+  --space-sm:0.875rem;
+  --space-md:1.5rem;
+  --space-lg:2.5rem;
+  --space-xl:4.5rem;
+  --dur:180ms;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--color-paper);color:var(--color-ink);font-family:var(--font-body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+::selection{background:var(--color-accent);color:var(--color-accent-ink)}
+a{color:var(--color-accent-hi);text-decoration-color:var(--color-rule);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--color-accent-hi)}
+:focus-visible{outline:2px solid var(--color-focus);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--font-display);font-weight:var(--display-weight);letter-spacing:var(--tracking-display);line-height:1.08;overflow-wrap:break-word;min-width:0;margin:0}
+p{margin:0}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:68rem;margin:0 auto;padding:0 clamp(1.25rem,5vw,3.5rem)}
+
+.hero{padding:clamp(3.5rem,10vh,6.5rem) 0 var(--space-lg)}
+.hero .slot{color:var(--color-apricot);font-weight:600;font-size:0.9375rem;margin-bottom:var(--space-md)}
+.hero h1{font-size:clamp(2.75rem,8vw,5.25rem);max-width:14ch}
+.hero .lede{color:var(--color-ink-2);max-width:56ch;margin-top:var(--space-md);font-size:1.125rem}
+.hero .actions{display:flex;flex-wrap:wrap;gap:var(--space-sm);margin-top:var(--space-lg)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 1.625rem;border-radius:var(--radius-pill);font-family:var(--font-body);font-weight:600;font-size:0.9375rem;text-decoration:none;transition:background-color var(--dur) var(--ease),transform var(--dur) var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--color-accent);color:var(--color-accent-ink);box-shadow:inset 0 1px 0 color-mix(in oklch,var(--color-light) 35%,transparent)}
+.btn-primary:hover{background:var(--color-accent-hi);color:var(--color-accent-ink)}
+.btn-ghost{background:color-mix(in oklch,var(--color-light) 4%,transparent);color:var(--color-ink);box-shadow:inset 0 0 0 1px var(--color-rule)}
+.btn-ghost:hover{background:color-mix(in oklch,var(--color-light) 8%,transparent);color:var(--color-ink)}
+
+section{margin-bottom:var(--space-xl)}
+section>h2{font-size:clamp(1.625rem,4vw,2.25rem);margin-bottom:var(--space-sm)}
+section>.intro{color:var(--color-muted);max-width:60ch;margin-bottom:var(--space-md)}
+
+.proof{border-top:var(--rule-hair) solid var(--color-rule);padding-top:var(--space-md)}
+.proof h3{font-size:clamp(1.375rem,3.4vw,1.875rem)}
+.proof h3 .apricot{color:var(--color-apricot)}
+.proof p{color:var(--color-ink-2);max-width:62ch;margin-top:var(--space-sm)}
+.proof .note{color:var(--color-muted)}
+.index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--space-lg);margin-top:var(--space-md);border-top:var(--rule-hair) solid var(--color-rule)}
+.index span{padding:0.625rem 0;border-bottom:var(--rule-hair) solid var(--color-rule);color:var(--color-ink-2)}
+@media (max-width:36rem){.index{grid-template-columns:minmax(0,1fr)}}
+
+.well{background:var(--color-well);color:var(--color-well-ink);border-radius:var(--radius-card);padding:clamp(1.5rem,4.5vw,3rem);margin-bottom:var(--space-xl)}
+.well h2{font-size:clamp(1.625rem,4vw,2.25rem);margin-bottom:var(--space-xs)}
+.well .intro{color:var(--color-well-muted);max-width:60ch;margin-bottom:var(--space-md)}
+.well a{color:var(--color-accent-deep)}
+.well :focus-visible{outline-color:var(--color-accent-deep)}
+.ledger{border-top:var(--rule-hair) solid var(--color-well-rule)}
+.plan{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0.25rem var(--space-md);padding:1.375rem 0;border-bottom:var(--rule-hair) solid var(--color-well-rule)}
+.plan h3{font-size:1.375rem}
+.plan h3 .pick{color:var(--color-accent-deep);font-size:0.9375rem;font-family:var(--font-body);font-weight:600;letter-spacing:0}
+.plan .price{font-family:var(--font-display);font-weight:var(--display-weight);letter-spacing:var(--tracking-display);font-size:clamp(1.5rem,4vw,2.125rem);line-height:1;text-align:right}
+.plan ul{grid-column:1/-1;margin:var(--space-xs) 0 0;padding:0;list-style:none;color:var(--color-well-muted);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0.125rem var(--space-lg)}
+@media (max-width:36rem){.plan ul{grid-template-columns:minmax(0,1fr)}}
+.plan .for{grid-column:1/-1;color:var(--color-well-muted);margin-top:var(--space-xs)}
+.well .note{color:var(--color-well-muted);margin-top:var(--space-md);max-width:62ch}
+
+.steps{border-top:var(--rule-hair) solid var(--color-rule)}
+.step{display:grid;grid-template-columns:3.5rem minmax(0,1fr);gap:var(--space-md);padding:1.25rem 0;border-bottom:var(--rule-hair) solid var(--color-rule)}
+.step .n{font-family:var(--font-display);font-weight:var(--display-weight);font-size:1.5rem;color:var(--color-muted);line-height:1.1}
+.step p{color:var(--color-ink-2);max-width:62ch}
+.step strong{color:var(--color-ink)}
+
+.cta{border-top:var(--rule-hair) solid var(--color-rule);padding-top:var(--space-lg)}
+.cta h2{font-size:clamp(1.875rem,5vw,2.75rem);margin-bottom:var(--space-sm)}
+.cta p{color:var(--color-ink-2);max-width:56ch}
+.cta .actions{margin-top:var(--space-md)}
+.cta .note{color:var(--color-muted);margin-top:var(--space-md);font-size:0.9375rem}
+footer{color:var(--color-muted);font-size:0.9375rem;padding-bottom:var(--space-xl)}
+footer a{color:var(--color-muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <p class="slot">Slot pengerjaan Desember 2026 sampai Januari 2027</p>
+    <h1>Website usaha, sampai online.</h1>
+    <p class="lede">Saya Ahmad Faojan. Saya bikin website buat usaha kamu sampai online, rapi, dan gampang dihubungi pelanggan. Bukan janji-janji, ada bukti kerja nyatanya di bawah.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://wa.me/628111393444?text=Halo%20Ahmad%2C%20saya%20mau%20tanya-tanya%20soal%20bikin%20website.">Chat WhatsApp</a>
+      <a class="btn btn-ghost" href="../">Lihat resume saya</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Bukti kerja</h2>
+    <div class="proof">
+      <h3><span class="apricot">DuitKita</span>, aplikasi keuangan keluarga</h3>
+      <p>Aplikasi web full yang sudah live dan dipakai harian: login aman, database real-time, puluhan fitur, dari pencatatan transaksi, anggaran, laporan keuangan, tabungan emas, sampai pengingat. Buka sendiri di <a href="https://duitkita-lilac.vercel.app" target="_blank" rel="noopener">duitkita-lilac.vercel.app</a>.</p>
+      <div class="index">
+        <span>Supabase</span>
+        <span>Vercel</span>
+        <span>Login dan 2FA</span>
+        <span>Database real-time</span>
+        <span>Export PDF</span>
+        <span>PWA, bisa offline</span>
+      </div>
+      <p class="note">Ini bukan template jadi. Dibangun dari nol, dirawat, dan terus ditambah fiturnya. Website usaha kamu dikerjakan dengan standar yang sama.</p>
+    </div>
+  </section>
+
+  <div class="well">
+    <h2>Paket dan harga</h2>
+    <p class="intro">Harga jelas di depan, tanpa biaya tersembunyi. Semua paket sudah termasuk dibantu pasang sampai online.</p>
+    <div class="ledger">
+      <div class="plan">
+        <h3>Landing Page</h3>
+        <p class="price num">Rp2.500.000</p>
+        <ul>
+          <li>1 halaman</li>
+          <li>Copywriting dibantu</li>
+          <li>Tombol dan form WhatsApp</li>
+          <li>Domain dibantu pasang</li>
+        </ul>
+        <p class="for">Cocok untuk promo produk, jasa, event.</p>
+      </div>
+      <div class="plan">
+        <h3>Company Profile <span class="pick">paling sering dipilih</span></h3>
+        <p class="price num">Rp4.000.000</p>
+        <ul>
+          <li>4 sampai 6 halaman</li>
+          <li>Profil, layanan, galeri</li>
+          <li>Kontak dan peta lokasi</li>
+          <li>Tombol WhatsApp</li>
+        </ul>
+        <p class="for">Cocok untuk UMKM, klinik, bengkel, kontraktor.</p>
+      </div>
+      <div class="plan">
+        <h3>Web Toko Online</h3>
+        <p class="price num">Rp5–7 jt</p>
+        <ul>
+          <li>Katalog produk</li>
+          <li>Keranjang dan checkout ke WhatsApp atau payment</li>
+          <li>Panel kelola produk</li>
+        </ul>
+        <p class="for">Cocok untuk toko, kuliner, fashion, distributor kecil.</p>
+      </div>
+    </div>
+    <p class="note">Butuh yang lain, misalnya revisi website lama atau aplikasi internal? Tanya dulu, nanti saya kasih estimasi.</p>
+  </div>
+
+  <section>
+    <h2>Cara kerja</h2>
+    <div class="steps">
+      <div class="step"><span class="n num">1</span><p><strong>Ngobrol dulu, gratis.</strong> Ceritakan usaha kamu dan maunya seperti apa. Saya tunjukkan contoh dulu tanpa komitmen.</p></div>
+      <div class="step"><span class="n num">2</span><p><strong>Kesepakatan tertulis 1 halaman.</strong> Ruang lingkup, timeline, jumlah revisi, dan skema bayar, jelas sebelum mulai.</p></div>
+      <div class="step"><span class="n num">3</span><p><strong>DP 50%, baru dikerjakan.</strong> Sisa 50% dibayar saat website serah terima dan sudah online.</p></div>
+      <div class="step"><span class="n num">4</span><p><strong>Revisi dan serah terima.</strong> Maksimal 2 kali revisi minor. Website online, kamu bisa cek sendiri sebelum pelunasan.</p></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Mau mulai?</h2>
+    <p>Chat saja dulu. Ceritakan usaha kamu, saya kasih gambaran dan estimasi. Tidak cocok pun tidak apa-apa.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://wa.me/628111393444?text=Halo%20Ahmad%2C%20saya%20mau%20tanya-tanya%20soal%20bikin%20website.">Chat WhatsApp</a>
+    </div>
+    <p class="note">Waktu terbaik menghubungi: pagi sebelum jam buka, atau sore setelah jam sibuk.</p>
+  </section>
+
+  <footer>Ahmad Faojan, Desember 2026. <a href="../">Resume</a></footer>
+</div>
+</body>
+</html>
