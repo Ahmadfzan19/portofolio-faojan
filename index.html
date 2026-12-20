@@ -5,84 +5,298 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ahmad Faojan — MIS &amp; Data Analyst</title>
 <meta name="description" content="Resume Ahmad Faojan, MIS & Data Analyst di perbankan Indonesia. SQL, Tableau, analisis data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600;700&family=Wix+Madefor+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f8f7;--card:#fff;--ink:#16211d;--muted:#5b6b64;--teal:#0f766e;--line:#d8e2de}
-@media(prefers-color-scheme:dark){:root{--bg:#0e1513;--card:#16201c;--ink:#e8f0ec;--muted:#9db3aa;--teal:#2dd4bf;--line:#26362f}}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
-main{max-width:760px;margin:0 auto;padding:28px 18px 48px}
-.hero{padding:28px 0 8px}.hero h1{font-size:2.1rem;margin:0 0 4px}.role{color:var(--teal);font-weight:700;font-size:1.1rem;margin:0}
-.tag{color:var(--muted);margin:12px 0 0;max-width:60ch}
-.stats{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 4px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;flex:1;min-width:140px}
-.stat b{font-size:1.35rem;display:block}.stat span{color:var(--muted);font-size:.85rem}
-section{margin-top:30px}h2{font-size:1.15rem;margin:0 0 14px;color:var(--teal)}
-.job{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
-.job h3{margin:0;font-size:1rem}.job .when{color:var(--muted);font-size:.88rem}.job p{margin:8px 0 0;color:var(--muted)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:.92rem}
-a{color:var(--teal)}footer{margin-top:40px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line);padding-top:16px}
-.btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:999px;margin-top:16px}
-@media(prefers-color-scheme:dark){.btn{color:#06231f}}
+/* Hallmark · v2.0.0 · redesign: full · theme: Dusk (manual deal, banking keywords) · genre: modern-minimal · shape: ledger index, words material · hero: slate, name set large, bone well below · signature: the career record as a ruled ledger with tabular years · dusk: fog/ridge/periwinkle-apricot/glass */
+/* Hallmark · critique: P5 H4 E5 S5 R5 V4 · slop tells removed: stat cards, chip cloud, job cards, middle-dot meta, system display face */
+:root{
+  --color-paper:oklch(17.5% 0.014 268);
+  --color-paper-2:oklch(21% 0.016 268);
+  --color-paper-3:oklch(25% 0.017 268);
+  --color-ink:oklch(96% 0.006 75);
+  --color-ink-2:oklch(85% 0.010 262);
+  --color-muted:oklch(70% 0.016 262);
+  --color-rule:oklch(30% 0.018 268);
+  --color-accent:oklch(77% 0.10 274);
+  --color-accent-ink:oklch(19% 0.035 274);
+  --color-accent-hi:oklch(84% 0.085 274);
+  --color-accent-deep:oklch(44% 0.13 274);
+  --color-apricot:oklch(83% 0.095 62);
+  --color-well:oklch(94% 0.012 70);
+  --color-well-2:oklch(92% 0.014 75);
+  --color-well-ink:oklch(21% 0.022 268);
+  --color-well-muted:oklch(47% 0.022 265);
+  --color-well-rule:oklch(87.5% 0.009 75);
+  --color-focus:oklch(80% 0.10 274);
+  --color-light:oklch(100% 0 0);
+  --font-display:"Wix Madefor Display",ui-sans-serif,system-ui,sans-serif;
+  --font-body:"Wix Madefor Text",ui-sans-serif,system-ui,sans-serif;
+  --radius-card:18px;
+  --radius-inner:10px;
+  --radius-pill:999px;
+  --rule-hair:1px;
+  --tracking-display:-0.022em;
+  --display-weight:500;
+  --space-xs:0.5rem;
+  --space-sm:0.875rem;
+  --space-md:1.5rem;
+  --space-lg:2.5rem;
+  --space-xl:4.5rem;
+  --dur:180ms;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{
+  margin:0;
+  background:var(--color-paper);
+  color:var(--color-ink);
+  font-family:var(--font-body);
+  font-size:1.0625rem;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--color-accent);color:var(--color-accent-ink)}
+a{color:var(--color-accent-hi);text-decoration-color:var(--color-rule);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--color-accent-hi)}
+:focus-visible{outline:2px solid var(--color-focus);outline-offset:3px;border-radius:2px}
+h1,h2,h3{
+  font-family:var(--font-display);
+  font-weight:var(--display-weight);
+  letter-spacing:var(--tracking-display);
+  line-height:1.08;
+  overflow-wrap:break-word;
+  min-width:0;
+  margin:0;
+}
+.num{font-variant-numeric:tabular-nums}
+.num .c{color:var(--color-muted)}
+
+.wrap{max-width:68rem;margin:0 auto;padding:0 clamp(1.25rem,5vw,3.5rem)}
+
+/* hero, slate */
+.hero{padding:clamp(3.5rem,10vh,6.5rem) 0 var(--space-lg)}
+.hero .name{font-size:clamp(3rem,9vw,5.75rem)}
+.hero .role{
+  font-family:var(--font-display);
+  font-size:clamp(1.375rem,3.4vw,1.875rem);
+  font-weight:var(--display-weight);
+  letter-spacing:var(--tracking-display);
+  color:var(--color-accent-hi);
+  margin:var(--space-sm) 0 0;
+}
+.hero .lede{color:var(--color-ink-2);max-width:56ch;margin:var(--space-md) 0 0;font-size:1.125rem}
+.hero .actions{display:flex;flex-wrap:wrap;gap:var(--space-sm);margin-top:var(--space-lg)}
+.btn{
+  display:inline-flex;align-items:center;min-height:48px;
+  padding:0 1.625rem;border-radius:var(--radius-pill);
+  font-family:var(--font-body);font-weight:600;font-size:0.9375rem;
+  text-decoration:none;
+  transition:background-color var(--dur) var(--ease),transform var(--dur) var(--ease);
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--color-accent);color:var(--color-accent-ink);box-shadow:inset 0 1px 0 color-mix(in oklch,var(--color-light) 35%,transparent)}
+.btn-primary:hover{background:var(--color-accent-hi);color:var(--color-accent-ink)}
+.btn-ghost{background:color-mix(in oklch,var(--color-light) 4%,transparent);color:var(--color-ink);box-shadow:inset 0 0 0 1px var(--color-rule)}
+.btn-ghost:hover{background:color-mix(in oklch,var(--color-light) 8%,transparent);color:var(--color-ink)}
+
+/* figures as a ruled table, not cards */
+.figures{border-top:var(--rule-hair) solid var(--color-rule);margin-bottom:var(--space-xl)}
+.figure{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:var(--space-md);
+  padding:1.125rem 0;border-bottom:var(--rule-hair) solid var(--color-rule);
+}
+.figure .what{color:var(--color-muted)}
+.figure .amount{
+  font-family:var(--font-display);font-weight:var(--display-weight);
+  letter-spacing:var(--tracking-display);font-size:clamp(1.75rem,4.5vw,2.5rem);line-height:1;
+  text-align:right;
+}
+.figure .amount small{display:block;font-family:var(--font-body);font-size:0.875rem;letter-spacing:0;color:var(--color-muted);margin-top:0.375rem}
+
+/* bone well, the record */
+.well{
+  background:var(--color-well);color:var(--color-well-ink);
+  border-radius:var(--radius-card);
+  padding:clamp(1.5rem,4.5vw,3rem);
+  margin-bottom:var(--space-xl);
+}
+.well h2{font-size:clamp(1.625rem,4vw,2.25rem);margin-bottom:var(--space-md)}
+.well a{color:var(--color-accent-deep);text-decoration-color:var(--color-well-rule)}
+.well a:hover{text-decoration-color:var(--color-accent-deep)}
+.well :focus-visible{outline-color:var(--color-accent-deep)}
+.ledger{border-top:var(--rule-hair) solid var(--color-well-rule)}
+.entry{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0.25rem var(--space-md);
+  padding:1.25rem 0;border-bottom:var(--rule-hair) solid var(--color-well-rule);
+}
+.entry h3{font-size:1.1875rem;line-height:1.25}
+.entry .when{color:var(--color-well-muted);text-align:right;white-space:nowrap;padding-top:0.125rem}
+.entry p{grid-column:1 / -1;color:var(--color-well-muted);margin:0.25rem 0 0;max-width:62ch}
+.entry .now{color:var(--color-accent-deep);font-weight:600}
+
+/* work, apricot signal for the open thing */
+.work{margin-bottom:var(--space-xl)}
+.work h2{font-size:clamp(1.625rem,4vw,2.25rem);margin-bottom:var(--space-md)}
+.work .panel{
+  background:var(--color-paper-2);border-radius:var(--radius-card);
+  box-shadow:inset 0 1px 0 color-mix(in oklch,var(--color-light) 6%,transparent),inset 0 0 0 1px var(--color-rule);
+  padding:clamp(1.5rem,4.5vw,2.5rem);
+}
+.work h3{font-size:clamp(1.5rem,4vw,2rem)}
+.work h3 a{color:var(--color-ink);text-decoration:none}
+.work h3 a:hover{color:var(--color-apricot)}
+.work p{color:var(--color-ink-2);max-width:58ch;margin:var(--space-sm) 0 0}
+.work .panel{border-top:2px solid var(--color-apricot)}
+
+/* skills as a ruled index */
+.skills{margin-bottom:var(--space-xl)}
+.skills h2{font-size:clamp(1.625rem,4vw,2.25rem);margin-bottom:var(--space-md)}
+.index{
+  list-style:none;margin:0;padding:0;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--space-lg);
+  border-top:var(--rule-hair) solid var(--color-rule);
+}
+.index li{padding:0.8125rem 0;border-bottom:var(--rule-hair) solid var(--color-rule);color:var(--color-ink-2)}
+
+footer{
+  border-top:var(--rule-hair) solid var(--color-rule);
+  padding:var(--space-lg) 0 var(--space-xl);
+  color:var(--color-muted);
+  display:flex;flex-wrap:wrap;gap:var(--space-xs) var(--space-lg);
+}
+footer .who{color:var(--color-ink);font-weight:600}
+
+@media (max-width:40rem){
+  .entry{grid-template-columns:minmax(0,1fr)}
+  .entry .when{text-align:left}
+  .index{grid-template-columns:minmax(0,1fr)}
+  .figure .amount small{max-width:16ch;margin-left:auto}
+}
+@media (prefers-reduced-motion:reduce){
+  .btn{transition:none}
+  .btn:active{transform:none}
+}
 </style>
 </head>
 <body>
-<main>
-  <div class="hero">
-    <h1>Ahmad Faojan</h1>
+<main class="wrap">
+
+  <header class="hero">
+    <h1 class="name">Ahmad Faojan</h1>
     <p class="role">MIS &amp; Data Analyst</p>
-    <p class="tag">Analis data di perbankan Indonesia sejak 2021 — mengubah data operasional bank menjadi laporan dan dashboard yang dipakai untuk keputusan. Perjalanan karier dimulai dari staf general affair dan teller, sampai hari ini di tim MIS.</p>
-    <a class="btn" href="mailto:ahmadfaojan95@gmail.com">Hubungi via email</a>
+    <p class="lede">Analis data di perbankan Indonesia sejak 2021 — mengubah data operasional bank menjadi laporan dan dashboard yang dipakai untuk keputusan. Perjalanan karier dimulai dari staf general affair dan teller, sampai hari ini di tim MIS.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="mailto:ahmadfaojan95@gmail.com">Hubungi via email</a>
+      <a class="btn btn-ghost" href="https://github.com/Ahmadfzan19">GitHub</a>
+    </div>
+  </header>
+
+  <div class="figures">
+    <div class="figure">
+      <span class="what">pengalaman kerja</span>
+      <span class="amount num">10+ tahun</span>
+    </div>
+    <div class="figure">
+      <span class="what">BCA, Mandiri, Bank Raya, Panin</span>
+      <span class="amount num">4 bank</span>
+    </div>
+    <div class="figure">
+      <span class="what">data analyst</span>
+      <span class="amount num">3 peran</span>
+    </div>
   </div>
 
-  <div class="stats">
-    <div class="stat"><b>10+ tahun</b><span>pengalaman kerja</span></div>
-    <div class="stat"><b>4 bank</b><span>BCA · Mandiri · Bank Raya · Panin</span></div>
-    <div class="stat"><b>3 peran</b><span>data analyst</span></div>
-  </div>
-
-  <section>
-    <h2>Pengalaman Kerja</h2>
-    <div class="job"><h3>MIS &amp; Data Analyst — PT Bank Pan Indonesia Tbk</h3><div class="when">Agustus 2023 — sekarang</div>
-    <p>Laporan dan analisis data untuk kebutuhan manajemen, termasuk pelaporan segmen SMB.</p></div>
-    <div class="job"><h3>Data Analyst — PT Bank Raya Indonesia Tbk</h3><div class="when">Juli 2022 — Agustus 2023</div></div>
-    <div class="job"><h3>Data Analyst — PT Bank Mandiri (Persero) Tbk</h3><div class="when">Januari 2021 — 2022</div></div>
-    <div class="job"><h3>Teller &amp; Marketing — PT Bank Central Asia Tbk</h3><div class="when">2017 — 2020</div>
-    <p>Melayani transaksi dan kebutuhan nasabah di cabang.</p></div>
-    <div class="job"><h3>Staff General Affair — PT Ditali Cipta Kreatif</h3><div class="when">2016 — 2017</div>
-    <p>Sebelumnya Office Boy, 2015 — 2016.</p></div>
-  </section>
-
-  <section>
-    <h2>Karya</h2>
-    <div class="job"><h3><a href="https://duitkita.my.id">DuitKita</a></h3>
-    <p>Aplikasi keuangan keluarga yang saya bangun dan pakai sendiri: pencatatan transaksi, anggaran, tujuan tabungan, laporan, jadwal dividen saham, dan buku bersama pasangan.</p></div>
-  </section>
-
-  <section>
-    <h2>Keahlian</h2>
-    <div class="chips">
-      <span class="chip">SQL (MySQL)</span><span class="chip">Python</span><span class="chip">Tableau</span>
-      <span class="chip">Google Data Studio</span><span class="chip">Excel Pivot Tables</span>
-      <span class="chip">Data Architecture</span><span class="chip">Microsoft Office</span>
-      <span class="chip">Adobe Illustrator</span><span class="chip">Photoshop</span><span class="chip">Canva</span>
+  <section class="well" aria-labelledby="pengalaman">
+    <h2 id="pengalaman">Pengalaman Kerja</h2>
+    <div class="ledger">
+      <article class="entry">
+        <h3>MIS &amp; Data Analyst, PT Bank Pan Indonesia Tbk</h3>
+        <span class="when num">Agustus 2023 — <span class="now">sekarang</span></span>
+        <p>Laporan dan analisis data untuk kebutuhan manajemen, termasuk pelaporan segmen SMB.</p>
+      </article>
+      <article class="entry">
+        <h3>Data Analyst, PT Bank Raya Indonesia Tbk</h3>
+        <span class="when num">Juli 2022 — Agustus 2023</span>
+      </article>
+      <article class="entry">
+        <h3>Data Analyst, PT Bank Mandiri (Persero) Tbk</h3>
+        <span class="when num">Januari 2021 — 2022</span>
+      </article>
+      <article class="entry">
+        <h3>Teller &amp; Marketing, PT Bank Central Asia Tbk</h3>
+        <span class="when num">2017 — 2020</span>
+        <p>Melayani transaksi dan kebutuhan nasabah di cabang.</p>
+      </article>
+      <article class="entry">
+        <h3>Staff General Affair, PT Ditali Cipta Kreatif</h3>
+        <span class="when num">2016 — 2017</span>
+        <p>Sebelumnya Office Boy, 2015 — 2016.</p>
+      </article>
     </div>
   </section>
 
-  <section>
-    <h2>Pendidikan &amp; Pelatihan</h2>
-    <div class="job"><h3>Sistem Informasi — Universitas Bung Karno, Jakarta</h3><div class="when">2014 — 2019 · IPK 3,11/4</div></div>
-    <div class="job"><h3>Administrasi Perkantoran — SMK Daarul Uluum, Jakarta</h3><div class="when">2010 — 2013</div></div>
-    <div class="job"><h3>Digitalent Scholarship — Pro Academy, Kemenkominfo</h3><div class="when">Mei — Juli 2021</div>
-    <p>EDA, visualisasi data dengan Python, fundamental SQL, dan proyek akhir analisis pelanggan ritel B2B (sertifikat DQLab &amp; Kemenkominfo).</p></div>
+  <section class="work" aria-labelledby="karya">
+    <h2 id="karya">Karya</h2>
+    <div class="panel">
+      <h3><a href="https://duitkita.my.id">DuitKita</a></h3>
+      <p>Aplikasi keuangan keluarga yang saya bangun dan pakai sendiri: pencatatan transaksi, anggaran, tujuan tabungan, laporan, jadwal dividen saham, dan buku bersama pasangan.</p>
+    </div>
   </section>
 
-  <section>
-    <h2>Bahasa</h2>
-    <div class="chips"><span class="chip">Bahasa Indonesia — fasih</span><span class="chip">English — elementary</span></div>
+  <section class="skills" aria-labelledby="keahlian">
+    <h2 id="keahlian">Keahlian</h2>
+    <ul class="index">
+      <li>SQL (MySQL)</li>
+      <li>Python</li>
+      <li>Tableau</li>
+      <li>Google Data Studio</li>
+      <li>Excel Pivot Tables</li>
+      <li>Data Architecture</li>
+      <li>Microsoft Office</li>
+      <li>Adobe Illustrator</li>
+      <li>Photoshop</li>
+      <li>Canva</li>
+    </ul>
+  </section>
+
+  <section class="well" aria-labelledby="pendidikan">
+    <h2 id="pendidikan">Pendidikan &amp; Pelatihan</h2>
+    <div class="ledger">
+      <article class="entry">
+        <h3>Sistem Informasi, Universitas Bung Karno, Jakarta</h3>
+        <span class="when num">2014 — 2019</span>
+        <p>IPK 3,11/4</p>
+      </article>
+      <article class="entry">
+        <h3>Administrasi Perkantoran, SMK Daarul Uluum, Jakarta</h3>
+        <span class="when num">2010 — 2013</span>
+      </article>
+      <article class="entry">
+        <h3>Digitalent Scholarship, Pro Academy, Kemenkominfo</h3>
+        <span class="when num">Mei — Juli 2021</span>
+        <p>EDA, visualisasi data dengan Python, fundamental SQL, dan proyek akhir analisis pelanggan ritel B2B (sertifikat DQLab &amp; Kemenkominfo).</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="skills" aria-labelledby="bahasa">
+    <h2 id="bahasa">Bahasa</h2>
+    <ul class="index">
+      <li>Bahasa Indonesia, fasih</li>
+      <li>English, elementary</li>
+    </ul>
   </section>
 
   <footer>
-    Ahmad Faojan · Jakarta, Indonesia · <a href="mailto:ahmadfaojan95@gmail.com">ahmadfaojan95@gmail.com</a> · <a href="https://github.com/Ahmadfzan19">GitHub</a>
+    <span class="who">Ahmad Faojan</span>
+    <span>Jakarta, Indonesia</span>
+    <a href="mailto:ahmadfaojan95@gmail.com">ahmadfaojan95@gmail.com</a>
+    <a href="https://github.com/Ahmadfzan19">GitHub</a>
   </footer>
+
 </main>
 </body>
 </html>
